@@ -1,0 +1,7 @@
+{
+  "groups": ["lab-engineering", "lab-monitoring"],
+  "users": {
+    "lab-alex": {"primary": "lab-engineering", "supplementary": ["lab-monitoring"], "shell": "/bin/bash"},
+    "lab-reporter": {"primary": "lab-monitoring", "supplementary": [], "shell": "/usr/sbin/nologin"}
+  }
+}
